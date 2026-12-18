@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro de Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
+<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro. Atendimento online para todo o Brasil, com base em Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
 <link rel="icon" href="data:,">
 <title>Tá ConferidoPro — Sistemas de Gestão</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -185,6 +185,13 @@ section{padding:84px 0}
   font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
   padding:5px 12px;border-radius:999px;
 }
+.card-shot{
+  display:block;border-radius:14px;overflow:hidden;margin-bottom:20px;
+  aspect-ratio:16/10;background:var(--surface2);border:1px solid var(--line);
+}
+.featured .card-shot{border-color:rgba(255,255,255,.2)}
+.card-shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.card-shot img.shot-left{object-position:12% top}
 .card-ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:color-mix(in srgb,var(--green) 13%,transparent);color:var(--green);margin-bottom:18px}
 .featured .card-ic{background:rgba(255,255,255,.12);color:var(--lime)}
 .card-ic svg{width:25px;height:25px}
@@ -218,15 +225,6 @@ section{padding:84px 0}
 .featured .btn-demo:hover{background:rgba(198,241,109,.12);border-color:var(--lime)}
 .card .alt-link{display:block;text-align:center;margin-top:12px;font-weight:800;font-size:.92rem;color:var(--green);padding:8px;min-height:40px}
 .products-note{margin-top:22px;color:var(--muted);font-size:.93rem;font-weight:600;text-align:center}
-
-
-.card-shot{display:block;margin:-6px 0 18px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--surface2)}
-.card-shot img{width:100%;height:100%;object-fit:cover;display:block}
-.card-shot.conta img{object-position:20% 50%}
-.about-photo{position:relative;width:292px;max-width:100%;aspect-ratio:1/1;align-self:center;justify-self:center}
-.about-photo img{width:100%;height:100%;object-fit:cover;display:block;border-radius:24px}
-.about-photo .seal{position:absolute;left:14px;bottom:14px;background:var(--lime);color:#0b222b;font-weight:800;font-size:.85rem;padding:7px 12px;border-radius:999px}
-@media (max-width:760px){.about-photo{width:min(248px,78vw)}}
 
 /* free tools */
 .free-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
@@ -276,10 +274,20 @@ section{padding:84px 0}
 .step h3{font-size:1.18rem;margin-bottom:8px}
 .step p{color:var(--muted);font-weight:500}
 
-.about{background:var(--deep2);color:var(--on-deep);border-radius:32px;padding:56px;display:grid;grid-template-columns:auto 1fr;gap:52px;align-items:center}
-.about .years{text-align:center;padding-right:52px;border-right:1px solid rgba(255,255,255,.14)}
-.about .years b{font-family:"Sora",sans-serif;font-size:5.2rem;font-weight:800;line-height:1;color:var(--lime);display:block}
-.about .years span{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;color:var(--on-deep-muted)}
+.about{background:var(--deep2);color:var(--on-deep);border-radius:32px;padding:56px;display:grid;grid-template-columns:292px 1fr;gap:52px;align-items:center}
+.about-photo{position:relative;margin:0;width:100%;aspect-ratio:1/1;align-self:center}
+.about-photo img{
+  display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;
+  border-radius:28px;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 48px rgba(0,0,0,.35);
+}
+.about-photo .years{
+  position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:10px;
+  background:var(--lime);color:#0b222b;border-radius:16px;padding:10px 16px 10px 14px;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.about-photo .years b{font-family:"Sora",sans-serif;font-size:2rem;font-weight:800;line-height:1;letter-spacing:-.03em}
+.about-photo .years span{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;line-height:1.25}
 .about .who{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:10px}
 .about h2{font-size:clamp(2rem,4vw,2.7rem);font-weight:800;margin-bottom:8px}
 .about .role{color:var(--on-deep);font-weight:800;font-size:1.02rem;margin-bottom:16px}
@@ -354,6 +362,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
   .strip-grid{grid-template-columns:repeat(2,1fr)}
   .stat{border-left:none;padding-left:0}
   .stat:nth-child(even){padding-left:24px;border-left:1px solid rgba(255,255,255,.12)}
+  .about{grid-template-columns:232px 1fr;gap:36px;padding:44px}
 }
 @media (max-width:760px){
   section{padding:60px 0}
@@ -376,9 +385,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
   .svc .go{grid-row:1/4;grid-column:2}
   .svc h3{grid-column:1}
   .svc p{grid-column:1}
-  .about{grid-template-columns:1fr;padding:40px 28px;gap:30px}
-  .about .years{border-right:none;border-bottom:1px solid rgba(255,255,255,.14);padding:0 0 26px;text-align:left;display:flex;align-items:baseline;gap:14px}
-  .about .years b{font-size:3.6rem}
+  .about{grid-template-columns:1fr;padding:40px 28px;gap:32px}
+  .about-photo{width:min(248px,78vw);margin-inline:auto}
   .cta{padding:48px 24px;border-radius:26px}
   .chip-a{top:-18px;right:8px}
   .chip-b{left:6px}
@@ -419,7 +427,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="pill"><i></i> Sistemas de gestão · Jundiaí/SP</span>
+        <span class="pill"><i></i> Atendimento online para todo o Brasil</span>
         <h1>Organize o financeiro da sua empresa em <em>um só sistema.</em></h1>
         <p class="lead">A Tá ConferidoPro cria sistemas para pequenas e médias empresas, imobiliárias e equipes de consórcio. Controle caixa, contas a pagar e receber, clientes e cobranças no celular ou no computador — sem depender de planilha.</p>
         <p class="slogan-hero">
@@ -485,7 +493,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
     <div class="wrap strip-grid">
       <div class="stat"><b>16 anos</b><span>de experiência financeira</span></div>
       <div class="stat"><b>4 produtos</b><span>para cada tamanho de empresa</span></div>
-      <div class="stat"><b>Jundiaí/SP</b><span>atendimento na região e online</span></div>
+      <div class="stat"><b>Todo o Brasil</b><span>atendimento online · base em Jundiaí/SP</span></div>
       <div class="stat"><b>Direto</b><span>suporte no WhatsApp, sem robô</span></div>
     </div>
   </div>
@@ -501,8 +509,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
 
       <div class="products">
         <article class="card rv">
+          <a class="card-shot" href="https://gestao-essencial-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — Gestão Essencial"><img src="prints/gestao-essencial.png" alt="Tela do Gestão Essencial: agenda do dia com atendimentos, concluídos e valor recebido" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/></svg></span>
-          <a class="card-shot" href="https://gestao-essencial-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do Gestão Essencial"><img src="prints/gestao-essencial.png" alt="Tela da agenda do dia do Gestão Essencial" loading="lazy"></a>
           <h3>Gestão Essencial</h3>
           <p class="for">Para pequenas empresas</p>
           <p class="price"><span class="cur">R$</span><span class="val">79</span><span class="per">/mês</span></p>
@@ -519,8 +527,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
 
         <article class="card featured rv">
           <span class="tag">Mais completo</span>
+          <a class="card-shot" href="https://gestao-pro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — Gestão Pro"><img src="prints/gestao-pro.png" alt="Tela do Gestão Pro: painel do mês com entradas, saídas, saldo e contas atrasadas para cobrar" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/><path d="M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></svg></span>
-          <a class="card-shot" href="https://gestao-pro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do Gestão Pro"><img src="prints/gestao-pro.png" alt="Tela inicial do Gestão Pro com o resumo do mês" loading="lazy"></a>
           <h3>Gestão Pro</h3>
           <p class="for">Para médias empresas</p>
           <p class="price"><span class="cur">R$</span><span class="val">197–297</span><span class="per">/mês</span></p>
@@ -536,8 +544,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
         </article>
 
         <article class="card rv">
+          <a class="card-shot" href="https://imobpro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — ImobPro Imobiliária"><img src="prints/imobpro-imobiliaria.png" alt="Tela do ImobPro Imobiliária: painel com leads sem retorno, imóveis disponíveis e funil de vendas" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
-          <a class="card-shot" href="https://imobpro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do ImobPro Imobiliária"><img src="prints/imobpro-imobiliaria.png" alt="Painel do ImobPro Imobiliária com leads e funil" loading="lazy"></a>
           <h3>ImobPro Imobiliária</h3>
           <p class="for">Para imobiliárias e corretores</p>
           <p class="price"><span class="cur">R$</span><span class="val">149–249</span><span class="per">/mês</span></p>
@@ -554,8 +562,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
 
         <article class="card rv">
           <span class="tag">Já no ar</span>
+          <a class="card-shot" href="https://contemplapro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — ContemplaPro"><img class="shot-left" src="prints/contemplapro.png" alt="Tela do ContemplaPro: apresentação de consórcio com números que o cliente entende e confia" width="1280" height="615" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span>
-          <a class="card-shot conta" href="https://contemplapro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do ContemplaPro"><img src="prints/contemplapro.png" alt="Tela de apresentação do ContemplaPro" loading="lazy"></a>
           <h3>ContemplaPro</h3>
           <p class="for">Para equipes de consórcio</p>
           <p class="price"><span class="cur">R$</span><span class="val">297</span><span class="per">pagamento único</span></p>
@@ -672,7 +680,10 @@ footer{padding:44px 0 96px;color:var(--muted)}
   <section id="sobre" style="padding-top:0">
     <div class="wrap">
       <div class="about rv">
-        <div class="about-photo"><img src="francisco-leite.jpg" alt="Francisco Leite, fundador da Tá ConferidoPro"><span class="seal">16 anos de financeiro</span></div>
+        <figure class="about-photo">
+          <img src="francisco-leite.jpg" alt="Francisco Leite, fundador da Tá ConferidoPro" width="800" height="800" loading="lazy">
+          <span class="years"><b>16</b><span>anos de<br>financeiro</span></span>
+        </figure>
         <div>
           <span class="who">Quem está por trás</span>
           <h2>Francisco Leite</h2>
@@ -725,7 +736,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
           Pedir proposta no WhatsApp
         </a>
-        <span class="phone">(11) 95231-6451 · Jundiaí/SP e região</span>
+        <span class="phone">(11) 95231-6451 · Atendimento online para todo o Brasil</span>
       </div>
     </div>
   </section>
@@ -746,7 +757,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
       <a href="https://wa.me/5511952316451" target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://instagram.com/taconferidopro" target="_blank" rel="noopener">Instagram</a>
     </nav>
-    <small>Francisco Leite · Jundiaí/SP · taconferidopro.com.br · © <span id="year">2026</span> Tá ConferidoPro</small>
+    <small>Francisco Leite · Base em Jundiaí/SP · Atendimento online para todo o Brasil · taconferidopro.com.br · © <span id="year">2026</span> Tá ConferidoPro</small>
   </div>
   <p class="wrap foot-slogan">Sistema não precisa ser complicado. <strong>Precisa ser eficiente.</strong></p>
 </footer>
