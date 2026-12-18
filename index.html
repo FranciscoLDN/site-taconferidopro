@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro de Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
+<link rel="icon" href="data:,">
+<title>Tá ConferidoPro — Sistemas de Gestão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f7f4; --surface:#ffffff; --surface2:#eaf2ec;
+  --ink:#0b222b; --muted:#52666b; --line:#d8e4db;
+  --deep:#07332a; --deep2:#0b222b; --green:#00a85c; --green-bright:#17c964;
+  --lime:#c6f16d; --on-deep:#eefaf2; --on-deep-muted:#a9c8ba;
+  --shadow:0 24px 60px rgba(7,51,42,.14);
+  --radius:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#07161c; --surface:#0d232c; --surface2:#102b33;
+    --ink:#ecf6f1; --muted:#a7bcb4; --line:#1e3d45;
+    --deep:#0a2e26; --deep2:#05141a; --shadow:0 24px 60px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Manrope",system-ui,sans-serif;font-size:16.5px;line-height:1.55;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 8px);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:28px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto;min-height:48px}
+.mark{
+  width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(0,168,92,.35);
+}
+.mark svg{width:24px;height:24px}
+.brand b{font-family:"Sora",sans-serif;font-size:1.12rem;letter-spacing:-.02em;display:block;line-height:1.05;text-transform:none;color:var(--ink)}
+.brand>span:last-child>span{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.brand .mark{color:#fff}
+.nav-links{display:flex;gap:6px}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.95rem;padding:10px 13px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:var(--surface2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:50px;padding:12px 22px;border-radius:14px;border:1px solid transparent;
+  font-weight:800;font-size:.98rem;text-decoration:none;cursor:pointer;
+  transition:transform .15s ease,background .15s ease,border-color .15s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:#00934f}
+.btn-dark{background:var(--deep2);color:#fff}
+@media (prefers-color-scheme:dark){.btn-dark{background:var(--lime);color:#0b222b}}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--green)}
+.btn-sm{min-height:46px;padding:10px 18px;font-size:.92rem}
+.menu-btn{display:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;width:48px;height:48px;place-items:center;cursor:pointer;color:var(--ink)}
+.menu-btn svg{width:24px;height:24px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:72px 0 64px}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(560px 380px at 88% -10%,rgba(23,201,100,.20),transparent 65%),
+    radial-gradient(480px 340px at -10% 30%,rgba(198,241,109,.25),transparent 65%),
+    repeating-linear-gradient(to bottom,transparent 0 55px,color-mix(in srgb,var(--line) 55%,transparent) 55px 56px);
+  mask-image:linear-gradient(to bottom,#000 55%,transparent);
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;
+  background:var(--surface);border:1px solid var(--line);font-size:.85rem;font-weight:800;color:var(--muted);
+}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green-bright);flex:none}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.1rem);font-weight:800;margin:22px 0 18px}
+.hero h1 em{font-style:normal;color:var(--green);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.14em;border-radius:99px;background:var(--lime);z-index:-1;opacity:.85}
+.lead{font-size:1.13rem;color:var(--muted);max-width:34rem;font-weight:500}
+.slogan-hero{
+  display:flex;align-items:flex-start;gap:12px;margin-top:26px;max-width:34rem;
+  font-family:"Sora",sans-serif;font-size:clamp(1.18rem,2.2vw,1.42rem);
+  font-weight:700;line-height:1.3;letter-spacing:-.015em;color:var(--ink);
+}
+.slogan-hero strong{color:var(--green);font-weight:800}
+.slogan-check{
+  width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--green);color:#fff;margin-top:2px;
+}
+.slogan-check svg{width:17px;height:17px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-note{margin-top:16px;font-size:.9rem;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:8px}
+.hero-note svg{width:17px;height:17px;color:var(--green);flex:none}
+
+/* dashboard mock */
+.dash-wrap{position:relative}
+.dash{
+  background:var(--surface);border:1px solid var(--line);border-radius:24px;
+  box-shadow:var(--shadow);padding:22px;position:relative;z-index:1;
+}
+.dash-head{display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.dot:first-child{background:#ff6b5e}.dot:nth-child(2){background:#ffc24d}.dot:nth-child(3){background:var(--green-bright)}
+.dash-head b{font-family:"Sora",sans-serif;font-size:.98rem;margin-left:6px}
+.badge-ok{
+  margin-left:auto;display:inline-flex;align-items:center;gap:6px;
+  background:color-mix(in srgb,var(--green) 14%,transparent);color:var(--green);
+  font-weight:800;font-size:.8rem;padding:5px 11px;border-radius:999px;
+}
+.badge-ok svg{width:14px;height:14px}
+.dash-rows{display:grid;gap:4px;padding:12px 0 4px}
+.dash-row{display:flex;align-items:center;gap:12px;padding:11px 10px;border-radius:14px}
+.dash-row:hover{background:var(--surface2)}
+.dash-ic{width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--surface2);color:var(--green)}
+.dash-ic svg{width:20px;height:20px}
+.dash-row b{display:block;font-size:.96rem;line-height:1.25}
+.dash-row span{font-size:.84rem;color:var(--muted);font-weight:600}
+.dash-row .st{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;color:var(--green);white-space:nowrap}
+.chart{margin-top:14px;background:var(--surface2);border-radius:16px;padding:16px 18px 12px}
+.chart-head{display:flex;justify-content:space-between;align-items:baseline;font-size:.85rem;font-weight:800;color:var(--muted)}
+.chart-head b{color:var(--ink);font-family:"Sora",sans-serif}
+.bars{display:flex;align-items:flex-end;gap:9px;height:86px;margin-top:12px}
+.bars i{flex:1;border-radius:7px 7px 3px 3px;background:color-mix(in srgb,var(--green) 38%,transparent)}
+.bars i.hot{background:var(--green)}
+.chip{
+  position:absolute;z-index:2;display:flex;align-items:center;gap:9px;
+  background:var(--deep2);color:#fff;font-weight:800;font-size:.88rem;
+  padding:11px 16px;border-radius:14px;box-shadow:var(--shadow);
+}
+.chip svg{width:18px;height:18px;color:var(--lime)}
+.chip-a{top:-20px;right:22px}
+.chip-b{bottom:-20px;left:14px;background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.chip-b svg{color:var(--green)}
+
+/* ---------- stats strip ---------- */
+.strip{background:var(--deep);color:var(--on-deep)}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:26px 24px;border-left:1px solid rgba(255,255,255,.12)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-family:"Sora",sans-serif;font-size:1.55rem;display:block;line-height:1.1}
+.stat span{color:var(--on-deep-muted);font-size:.9rem;font-weight:600}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.sec-head{max-width:40rem;margin-bottom:44px}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:2px;background:var(--green);border-radius:2px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800;margin:14px 0 12px}
+.sec-head p{color:var(--muted);font-size:1.05rem;font-weight:500}
+
+/* products */
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;display:flex;flex-direction:column;position:relative;
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--green) 55%,var(--line));box-shadow:var(--shadow)}
+.card.featured{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.card .tag{
+  position:absolute;top:-13px;left:22px;background:var(--lime);color:#0b222b;
+  font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px;
+}
+.card-ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:color-mix(in srgb,var(--green) 13%,transparent);color:var(--green);margin-bottom:18px}
+.featured .card-ic{background:rgba(255,255,255,.12);color:var(--lime)}
+.card-ic svg{width:25px;height:25px}
+.card h3{font-size:1.28rem;font-weight:700}
+.card .for{color:var(--muted);font-size:.93rem;font-weight:600;margin-top:5px}
+.featured .for{color:var(--on-deep-muted)}
+.price{margin:20px 0 4px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.price .cur{font-weight:800;color:var(--muted);font-size:.95rem}
+.featured .price .cur{color:var(--on-deep-muted)}
+.price .val{font-family:"Sora",sans-serif;font-size:1.9rem;font-weight:800;letter-spacing:-.03em}
+.price .per{color:var(--muted);font-weight:700;font-size:.92rem}
+.featured .price .per{color:var(--on-deep-muted)}
+.launch{
+  display:inline-flex;align-items:center;gap:7px;margin-top:8px;
+  background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green);
+  font-size:.8rem;font-weight:800;letter-spacing:.02em;
+  padding:5px 11px;border-radius:999px;width:fit-content;
+}
+.launch::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-bright);flex:none}
+.featured .launch{background:rgba(198,241,109,.16);color:var(--lime)}
+.card ul{list-style:none;margin:18px 0 24px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:.95rem;font-weight:600}
+.featured ul{border-top-color:rgba(255,255,255,.16)}
+.card li{display:flex;gap:10px;align-items:flex-start}
+.card li svg{width:18px;height:18px;color:var(--green);flex:none;margin-top:2px}
+.featured li svg{color:var(--lime)}
+.card .btn{margin-top:auto;width:100%}
+.card .btn + .btn{margin-top:10px}
+.btn-demo{background:transparent;border-color:color-mix(in srgb,var(--green) 55%,var(--line));color:var(--green)}
+.btn-demo:hover{background:color-mix(in srgb,var(--green) 9%,transparent);border-color:var(--green)}
+.featured .btn-demo{border-color:rgba(198,241,109,.55);color:var(--lime)}
+.featured .btn-demo:hover{background:rgba(198,241,109,.12);border-color:var(--lime)}
+.card .alt-link{display:block;text-align:center;margin-top:12px;font-weight:800;font-size:.92rem;color:var(--green);padding:8px;min-height:40px}
+.products-note{margin-top:22px;color:var(--muted);font-size:.93rem;font-weight:600;text-align:center}
+
+
+.card-shot{display:block;margin:-6px 0 18px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--surface2)}
+.card-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.card-shot.conta img{object-position:20% 50%}
+.about-photo{position:relative;width:292px;max-width:100%;aspect-ratio:1/1;align-self:center;justify-self:center}
+.about-photo img{width:100%;height:100%;object-fit:cover;display:block;border-radius:24px}
+.about-photo .seal{position:absolute;left:14px;bottom:14px;background:var(--lime);color:#0b222b;font-weight:800;font-size:.85rem;padding:7px 12px;border-radius:999px}
+@media (max-width:760px){.about-photo{width:min(248px,78vw)}}
+
+/* free tools */
+.free-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.free-card{
+  background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;display:flex;flex-direction:column;position:relative;
+}
+.free-card .free-tag{
+  position:absolute;top:-13px;left:22px;background:var(--green);color:#fff;
+  font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px;
+}
+.free-card h3{font-size:1.22rem;font-weight:700;margin-top:4px}
+.free-card p{color:var(--muted);font-size:.95rem;font-weight:600;margin:6px 0 22px}
+.free-card .btn{margin-top:auto;width:100%}
+.btn-soon{background:transparent;border:1px dashed var(--line);color:var(--muted);cursor:default}
+.free-warn{
+  display:flex;gap:14px;align-items:flex-start;margin-top:26px;
+  background:color-mix(in srgb,var(--lime) 22%,var(--surface));
+  border:1px solid color-mix(in srgb,var(--green) 45%,var(--line));
+  border-radius:16px;padding:18px 20px;font-weight:700;font-size:.98rem;
+}
+.free-warn svg{width:24px;height:24px;color:var(--green);flex:none;margin-top:1px}
+
+/* services */
+.services-sec{background:var(--surface);border-block:1px solid var(--line)}
+.svc-list{border-top:1px solid var(--line)}
+.svc{
+  display:grid;grid-template-columns:70px 1fr 1.2fr auto;gap:22px;align-items:center;
+  padding:28px 6px;border-bottom:1px solid var(--line);text-decoration:none;
+  transition:background .15s ease;
+}
+.svc:hover{background:var(--surface2)}
+.svc .num{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--green);font-size:.95rem}
+.svc h3{font-size:1.3rem;font-weight:700}
+.svc p{color:var(--muted);font-weight:500}
+.svc .go{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--green);flex:none;background:var(--surface)}
+.svc .go svg{width:20px;height:20px}
+
+/* how + about */
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px}
+.step .n{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--deep);color:var(--lime);font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;margin-bottom:18px;
+}
+.step h3{font-size:1.18rem;margin-bottom:8px}
+.step p{color:var(--muted);font-weight:500}
+
+.about{background:var(--deep2);color:var(--on-deep);border-radius:32px;padding:56px;display:grid;grid-template-columns:auto 1fr;gap:52px;align-items:center}
+.about .years{text-align:center;padding-right:52px;border-right:1px solid rgba(255,255,255,.14)}
+.about .years b{font-family:"Sora",sans-serif;font-size:5.2rem;font-weight:800;line-height:1;color:var(--lime);display:block}
+.about .years span{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;color:var(--on-deep-muted)}
+.about .who{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:10px}
+.about h2{font-size:clamp(2rem,4vw,2.7rem);font-weight:800;margin-bottom:8px}
+.about .role{color:var(--on-deep);font-weight:800;font-size:1.02rem;margin-bottom:16px}
+.about .role span{color:var(--lime)}
+.about p{color:var(--on-deep-muted);font-weight:500;max-width:38rem}
+.about .closing{margin-top:22px;color:var(--on-deep);font-weight:800;font-size:1.05rem}
+.about .closing strong{color:var(--lime)}
+.about .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.about .skills span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700}
+
+/* faq */
+.faq{max-width:760px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq summary{
+  cursor:pointer;list-style:none;padding:19px 22px;font-family:"Sora",sans-serif;
+  font-weight:700;font-size:1.02rem;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:20px;height:20px;color:var(--green);flex:none;transition:transform .2s ease}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq .a{padding:0 22px 20px;color:var(--muted);font-weight:500}
+
+/* final cta */
+.cta{
+  background:var(--deep);color:var(--on-deep);border-radius:32px;padding:64px 40px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 300px at 50% -20%,rgba(23,201,100,.35),transparent 65%)}
+.cta>*{position:relative}
+.cta h2{font-size:clamp(2rem,4.6vw,3rem);font-weight:800;max-width:22ch;margin-inline:auto}
+.cta p{color:var(--on-deep-muted);font-weight:600;margin:16px auto 30px;max-width:34rem}
+.cta .btn{font-size:1.05rem;min-height:58px;padding:15px 30px}
+.cta .phone{display:block;margin-top:18px;font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--on-deep-muted)}
+
+footer{padding:44px 0 96px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:30px}
+.foot .brand b{color:var(--ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px}
+.foot nav a{text-decoration:none;font-weight:700;font-size:.93rem;padding:9px 11px;min-height:40px;display:inline-flex;align-items:center;border-radius:9px}
+.foot nav a:hover{background:var(--surface2)}
+.foot small{font-weight:600}
+.foot-slogan{
+  margin-top:34px;text-align:center;
+  font-family:"Sora",sans-serif;font-size:clamp(1.05rem,2vw,1.25rem);
+  font-weight:700;line-height:1.35;letter-spacing:-.015em;color:var(--ink);
+}
+.foot-slogan strong{color:var(--green);font-weight:800}
+
+/* floating whatsapp */
+.wa-float{
+  position:fixed;right:18px;z-index:60;width:60px;height:60px;border-radius:50%;
+  bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);
+  background:#22c15e;color:#fff;display:grid;place-items:center;text-decoration:none;
+  box-shadow:0 14px 34px rgba(0,140,70,.45);
+}
+.wa-float svg{width:30px;height:30px}
+.wa-float:active{transform:scale(.95)}
+
+/* content is always visible from load (no scroll-hidden sections) */
+.rv{opacity:1}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1020px){
+  .products{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:64px}
+  .dash-wrap{max-width:560px}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+  .stat{border-left:none;padding-left:0}
+  .stat:nth-child(even){padding-left:24px;border-left:1px solid rgba(255,255,255,.12)}
+}
+@media (max-width:760px){
+  section{padding:60px 0}
+  .hero{padding:48px 0 56px}
+  .nav{gap:12px}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:var(--surface);border-bottom:1px solid var(--line);padding:12px 20px 18px;gap:2px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 12px}
+  .nav .btn{display:none}
+  .menu-btn{display:grid}
+  .products{grid-template-columns:1fr}
+  .free-grid{grid-template-columns:1fr}
+  .card.featured{order:-1}
+  .how-grid{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr auto;gap:8px 16px;padding:24px 2px}
+  .svc .num{grid-column:1}
+  .svc .go{grid-row:1/4;grid-column:2}
+  .svc h3{grid-column:1}
+  .svc p{grid-column:1}
+  .about{grid-template-columns:1fr;padding:40px 28px;gap:30px}
+  .about .years{border-right:none;border-bottom:1px solid rgba(255,255,255,.14);padding:0 0 26px;text-align:left;display:flex;align-items:baseline;gap:14px}
+  .about .years b{font-size:3.6rem}
+  .cta{padding:48px 24px;border-radius:26px}
+  .chip-a{top:-18px;right:8px}
+  .chip-b{left:6px}
+  .dash-head b{white-space:nowrap;font-size:.92rem}
+  .dash{padding:20px 18px}
+  .hero h1 em{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Tá ConferidoPro — início">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+      <span><b>Tá ConferidoPro</b><span>Sistemas de Gestão</span></span>
+    </a>
+    <nav class="nav-links" id="menu" aria-label="Navegação principal">
+      <a href="#produtos">Produtos</a>
+      <a href="#gratuitas">Gratuitas</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20os%20sistemas%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+      WhatsApp
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i> Sistemas de gestão · Jundiaí/SP</span>
+        <h1>Organize o financeiro da sua empresa em <em>um só sistema.</em></h1>
+        <p class="lead">A Tá ConferidoPro cria sistemas para pequenas e médias empresas, imobiliárias e equipes de consórcio. Controle caixa, contas a pagar e receber, clientes e cobranças no celular ou no computador — sem depender de planilha.</p>
+        <p class="slogan-hero">
+          <span class="slogan-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <span>Sistema não precisa ser complicado. <strong>Precisa ser eficiente.</strong></span>
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-dark" href="#produtos">Ver produtos e preços</a>
+          <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20organizar%20minha%20empresa%20com%20um%20sistema%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          Atendimento direto com Francisco Leite, quem desenvolve o sistema.
+        </p>
+      </div>
+
+      <div class="dash-wrap" aria-hidden="true">
+        <div class="chip chip-a">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          Conciliação feita
+        </div>
+        <div class="dash">
+          <div class="dash-head">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <b>Painel da empresa</b>
+            <span class="badge-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Conferido</span>
+          </div>
+          <div class="dash-rows">
+            <div class="dash-row">
+              <span class="dash-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg></span>
+              <span><b>Contas a pagar</b><span>Vencimentos sob controle</span></span>
+              <span class="st">EM DIA</span>
+            </div>
+            <div class="dash-row">
+              <span class="dash-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m0 0l-4.5-4.5M12 16l4.5-4.5"/><path d="M4 20h16"/></svg></span>
+              <span><b>Contas a receber</b><span>Cobranças acompanhadas</span></span>
+              <span class="st">EM DIA</span>
+            </div>
+            <div class="dash-row">
+              <span class="dash-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.5a3.5 3.5 0 0 1 0 6.4M18.5 14.9c1.7.8 2.5 2.6 2.5 5.1"/></svg></span>
+              <span><b>Clientes</b><span>Histórico e retornos</span></span>
+              <span class="st">OK</span>
+            </div>
+          </div>
+          <div class="chart">
+            <div class="chart-head"><b>Fluxo de caixa</b><span>entradas × saídas</span></div>
+            <div class="bars"><i style="height:38%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:58%"></i><i style="height:80%"></i><i class="hot" style="height:96%"></i></div>
+          </div>
+        </div>
+        <div class="chip chip-b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          Cobrança enviada no WhatsApp
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap strip-grid">
+      <div class="stat"><b>16 anos</b><span>de experiência financeira</span></div>
+      <div class="stat"><b>4 produtos</b><span>para cada tamanho de empresa</span></div>
+      <div class="stat"><b>Jundiaí/SP</b><span>atendimento na região e online</span></div>
+      <div class="stat"><b>Direto</b><span>suporte no WhatsApp, sem robô</span></div>
+    </div>
+  </div>
+
+  <!-- PRODUTOS -->
+  <section id="produtos">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Produtos</span>
+        <h2>Um sistema para cada operação</h2>
+        <p>Preço claro, sem surpresa. Escolha pelo tamanho da sua empresa — e cresça sem trocar de sistema.</p>
+      </div>
+
+      <div class="products">
+        <article class="card rv">
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/></svg></span>
+          <a class="card-shot" href="https://gestao-essencial-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do Gestão Essencial"><img src="prints/gestao-essencial.png" alt="Tela da agenda do dia do Gestão Essencial" loading="lazy"></a>
+          <h3>Gestão Essencial</h3>
+          <p class="for">Para pequenas empresas</p>
+          <p class="price"><span class="cur">R$</span><span class="val">79</span><span class="per">/mês</span></p>
+          <span class="launch">preço de lançamento</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Caixa e fluxo de caixa</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Contas a pagar e receber</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Clientes e cobranças</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Relatórios simples e claros</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gest%C3%A3o%20Essencial%20(R%24%2079%2Fm%C3%AAs)." target="_blank" rel="noopener">Quero o Essencial</a>
+          <a class="btn btn-demo" href="https://gestao-essencial-taconferidopro.vercel.app" target="_blank" rel="noopener">Ver demonstração</a>
+        </article>
+
+        <article class="card featured rv">
+          <span class="tag">Mais completo</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/><path d="M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></svg></span>
+          <a class="card-shot" href="https://gestao-pro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do Gestão Pro"><img src="prints/gestao-pro.png" alt="Tela inicial do Gestão Pro com o resumo do mês" loading="lazy"></a>
+          <h3>Gestão Pro</h3>
+          <p class="for">Para médias empresas</p>
+          <p class="price"><span class="cur">R$</span><span class="val">197–297</span><span class="per">/mês</span></p>
+          <span class="launch">preço de lançamento</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Tudo do Essencial</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Equipe com acessos e permissões</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Conciliação e fechamento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Relatórios gerenciais</li>
+          </ul>
+          <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Gest%C3%A3o%20Pro%20para%20minha%20empresa." target="_blank" rel="noopener">Quero o Pro</a>
+          <a class="btn btn-demo" href="https://gestao-pro-taconferidopro.vercel.app" target="_blank" rel="noopener">Ver demonstração</a>
+        </article>
+
+        <article class="card rv">
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+          <a class="card-shot" href="https://imobpro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do ImobPro Imobiliária"><img src="prints/imobpro-imobiliaria.png" alt="Painel do ImobPro Imobiliária com leads e funil" loading="lazy"></a>
+          <h3>ImobPro Imobiliária</h3>
+          <p class="for">Para imobiliárias e corretores</p>
+          <p class="price"><span class="cur">R$</span><span class="val">149–249</span><span class="per">/mês</span></p>
+          <span class="launch">preço de lançamento</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Imóveis e clientes organizados</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Leads, agenda e retornos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Comissões sob controle</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Acompanhamento da equipe</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20ImobPro%20Imobili%C3%A1ria." target="_blank" rel="noopener">Quero o ImobPro</a>
+          <a class="btn btn-demo" href="https://imobpro-taconferidopro.vercel.app" target="_blank" rel="noopener">Ver demonstração</a>
+        </article>
+
+        <article class="card rv">
+          <span class="tag">Já no ar</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span>
+          <a class="card-shot conta" href="https://contemplapro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração do ContemplaPro"><img src="prints/contemplapro.png" alt="Tela de apresentação do ContemplaPro" loading="lazy"></a>
+          <h3>ContemplaPro</h3>
+          <p class="for">Para equipes de consórcio</p>
+          <p class="price"><span class="cur">R$</span><span class="val">297</span><span class="per">pagamento único</span></p>
+          <span class="launch">preço de lançamento</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Simulador de consórcio completo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas para o cliente</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Gestor + equipe de vendedores</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Comissões e caixa da empresa</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20o%20ContemplaPro%20(R%24%20297%20%C3%BAnico)." target="_blank" rel="noopener">Quero o ContemplaPro</a>
+          <a class="btn btn-demo" href="https://contemplapro.vercel.app" target="_blank" rel="noopener">Ver demonstração</a>
+        </article>
+      </div>
+      <p class="products-note">O valor final depende do tamanho da operação. Chama no WhatsApp que a gente define junto, sem compromisso.</p>
+    </div>
+  </section>
+
+  <!-- FERRAMENTAS GRATUITAS -->
+  <section id="gratuitas" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Ferramentas gratuitas</span>
+        <h2>Comece sem pagar nada</h2>
+        <p>Três ferramentas grátis para usar agora, direto no navegador.</p>
+      </div>
+
+      <div class="free-grid">
+        <article class="free-card rv">
+          <span class="free-tag">Grátis</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.5a3.5 3.5 0 0 1 0 6.4M18.5 14.9c1.7.8 2.5 2.6 2.5 5.1"/></svg></span>
+          <h3>CRM do Vendedor</h3>
+          <p>Para vendedor de consórcio: clientes, ligações e comissões organizados.</p>
+          <a class="btn btn-dark" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener">Acessar grátis</a>
+        </article>
+
+        <article class="free-card rv">
+          <span class="free-tag">Grátis</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/></svg></span>
+          <h3>ImobPro do Corretor</h3>
+          <p>Para corretor autônomo: imóveis, clientes e agenda em um só lugar.</p>
+          <a class="btn btn-dark" href="https://corretorpro-plum.vercel.app" target="_blank" rel="noopener">Acessar grátis</a>
+        </article>
+
+        <article class="free-card rv">
+          <span class="free-tag">Grátis</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg></span>
+          <h3>Fluxo de Caixa PF e PJ</h3>
+          <p>Entradas, saídas e saldo — do seu bolso e da sua empresa.</p>
+          <a class="btn btn-dark" href="https://fluxo-caixa-pf-pj.vercel.app" target="_blank" rel="noopener">Acessar grátis</a>
+        </article>
+      </div>
+
+      <p class="free-warn rv" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L2.5 20h19L12 3z"/><path d="M12 10v4.5M12 17.5h.01"/></svg>
+        <span>Grátis, sem cadastro. Seus dados ficam só neste aparelho — antes de trocar de celular ou computador, faça o backup dentro da ferramenta. Guarde seu código de recuperação de senha.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services-sec" id="servicos">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Serviços</span>
+        <h2>Precisa de algo fora do padrão?</h2>
+        <p>Além dos produtos prontos, a Tá ConferidoPro monta a solução do jeito que a sua empresa trabalha.</p>
+      </div>
+      <div class="svc-list">
+        <a class="svc rv" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Preciso%20de%20um%20sistema%20sob%20medida%20para%20minha%20empresa." target="_blank" rel="noopener">
+          <span class="num">01</span>
+          <h3>Sistema sob medida</h3>
+          <p>Um sistema desenhado para o seu processo, a partir de um modelo pronto — mais rápido e mais barato que começar do zero.</p>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc rv" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20organizar%20o%20financeiro%20da%20minha%20empresa." target="_blank" rel="noopener">
+          <span class="num">02</span>
+          <h3>Organização financeira</h3>
+          <p>Caixa, contas e cobranças colocados em ordem, com sistema e rotina — experiência de quem viveu o financeiro por dentro.</p>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc rv" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20organizar%20minhas%20cobran%C3%A7as%20pelo%20WhatsApp." target="_blank" rel="noopener">
+          <span class="num">03</span>
+          <h3>Cobrança organizada pelo WhatsApp</h3>
+          <p>O sistema prepara a mensagem com nome e valor, você confere e envia um a um com um toque — sem disparo em lote.</p>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc rv" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Tenho%20uma%20planilha%20e%20quero%20transformar%20em%20sistema." target="_blank" rel="noopener">
+          <span class="num">04</span>
+          <h3>Sua planilha virando sistema</h3>
+          <p>Aquela planilha que só você entende vira um sistema de verdade: com acesso, histórico e relatórios.</p>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Como funciona</span>
+        <h2>Simples do começo ao fim</h2>
+      </div>
+      <div class="how-grid">
+        <div class="step rv"><span class="n">1</span><h3>Conversa no WhatsApp</h3><p>Você conta como sua empresa funciona hoje e onde está a bagunça. Sem formulário, sem robô.</p></div>
+        <div class="step rv"><span class="n">2</span><h3>Proposta clara</h3><p>Produto ou serviço indicado para o seu caso, com preço fechado antes de começar.</p></div>
+        <div class="step rv"><span class="n">3</span><h3>Implantação acompanhada</h3><p>Sistema no ar, equipe orientada e suporte direto com quem desenvolveu.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" style="padding-top:0">
+    <div class="wrap">
+      <div class="about rv">
+        <div class="about-photo"><img src="francisco-leite.jpg" alt="Francisco Leite, fundador da Tá ConferidoPro"><span class="seal">16 anos de financeiro</span></div>
+        <div>
+          <span class="who">Quem está por trás</span>
+          <h2>Francisco Leite</h2>
+          <p class="role">Especialista Financeiro, em processos e melhorias <span>·</span> morador de Jundiaí/SP</p>
+          <p>São 16 anos dentro do financeiro de empresas reais, com formação em Gestão Financeira. Construo cada sistema a partir dessa rotina — do que o caixa, a cobrança e o fechamento exigem de verdade, não de teoria.</p>
+          <div class="skills">
+            <span>Contas a pagar e receber</span><span>Cobrança</span><span>Faturamento</span><span>Fluxo de caixa</span><span>Conciliação bancária</span><span>Fechamento contábil</span><span>Auditorias</span>
+          </div>
+          <p class="closing">Quem atende você é quem construiu o sistema. <strong>Sem robô de suporte.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Dúvidas frequentes</span>
+        <h2>Antes de chamar</h2>
+      </div>
+      <div class="faq rv">
+        <details>
+          <summary>Funciona no celular?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">Sim. Os sistemas rodam no navegador, no celular e no computador, sem instalar nada pesado.</p>
+        </details>
+        <details>
+          <summary>Sou pequena empresa. Por onde começo?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">Pelo Gestão Essencial, de R$ 79/mês: caixa, contas, clientes e cobranças. Se a empresa crescer, você sobe para o Pro sem perder o histórico.</p>
+        </details>
+        <details>
+          <summary>Meu negócio é diferente. Dá para adaptar?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">Dá. Os sistemas partem de um modelo pronto e são ajustados ao seu processo — inclusive transformando a planilha que você já usa em sistema.</p>
+        </details>
+        <details>
+          <summary>Como peço uma proposta?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">Chama no WhatsApp (11) 95231-6451, conta rapidinho o que sua empresa faz e o que você precisa organizar. A proposta volta com preço fechado.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta rv">
+        <h2>Pronto para deixar tudo conferido?</h2>
+        <p>Chama no WhatsApp, conta como sua empresa trabalha hoje e receba a indicação certa — produto pronto ou sob medida.</p>
+        <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20uma%20proposta%20da%20T%C3%A1%20ConferidoPro%20para%20minha%20empresa." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+          Pedir proposta no WhatsApp
+        </a>
+        <span class="phone">(11) 95231-6451 · Jundiaí/SP e região</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#inicio" aria-label="Tá ConferidoPro — voltar ao início">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+      <span><b>Tá ConferidoPro</b><span>Sistemas de Gestão</span></span>
+    </a>
+    <nav aria-label="Links do rodapé">
+      <a href="#produtos">Produtos</a>
+      <a href="#gratuitas">Gratuitas</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="https://contemplapro.vercel.app" target="_blank" rel="noopener">ContemplaPro</a>
+      <a href="https://wa.me/5511952316451" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/taconferidopro" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <small>Francisco Leite · Jundiaí/SP · taconferidopro.com.br · © <span id="year">2026</span> Tá ConferidoPro</small>
+  </div>
+  <p class="wrap foot-slogan">Sistema não precisa ser complicado. <strong>Precisa ser eficiente.</strong></p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener" aria-label="Falar no WhatsApp (11) 95231-6451">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  });
+  document.getElementById('year').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else{
+    els.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
