@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex">
+<meta name="description" content="Pagamento recebido — Tá ConferidoPro. Confira seu email para acessar o sistema.">
+<link rel="icon" href="data:,">
+<title>Pagamento recebido — Tá ConferidoPro</title>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="edcd4a9d-54f7-4445-bad4-718b1d083bc0"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light only;--navy:#0b1f3a;--bg:#eaf1f8;--ink:#10233c;--muted:#4c6178;--line:#cfdeee;--green:#00a85c;--green-bright:#17c964;--amber:#b97a00;--red:#c0392b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;flex-direction:column}
+header{background:var(--navy);color:#fff}
+.nav{width:min(880px,calc(100% - 40px));margin-inline:auto;display:flex;align-items:center;gap:11px;min-height:68px}
+.mark{width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;background:rgba(23,201,100,.16);border:1.5px solid var(--green-bright);color:var(--green-bright)}
+.mark svg{width:24px;height:24px}
+.brand b{font-family:"Sora",sans-serif;font-size:1.12rem;letter-spacing:-.02em;display:block;line-height:1.05}
+.brand span{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#a9c2dd}
+main{flex:1;width:min(680px,calc(100% - 40px));margin-inline:auto;padding:44px 0 36px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 24px 60px rgba(11,31,58,.13);padding:38px 34px;text-align:center}
+.icone{width:84px;height:84px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:rgba(0,168,92,.12);color:var(--green)}
+.icone svg{width:44px;height:44px}
+body[data-status="pendente"] .icone{background:rgba(185,122,0,.13);color:var(--amber)}
+body[data-status="falha"] .icone{background:rgba(192,57,43,.11);color:var(--red)}
+h1{font-family:"Sora",sans-serif;font-size:clamp(1.9rem,5vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0 0 14px}
+.lead{color:var(--muted);font-weight:600;max-width:32rem;margin:0 auto}
+.lead strong{color:var(--ink)}
+.aviso{margin:24px auto 0;max-width:32rem;background:#eef6ff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-align:left;font-weight:600;color:var(--muted)}
+.aviso strong{color:var(--ink)}
+.passos{margin:28px auto 0;max-width:32rem;text-align:left;padding:0;list-style:none;counter-reset:passo;display:grid;gap:14px}
+.passos li{display:flex;gap:13px;align-items:flex-start;font-weight:600;color:var(--muted)}
+.passos li strong{color:var(--ink)}
+.passos li::before{counter-increment:passo;content:counter(passo);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800;font-size:.92rem;margin-top:1px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:14px;font-weight:800;font-size:.98rem;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:#00934f}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--green)}
+.suporte{margin-top:22px;color:var(--muted);font-weight:600;font-size:.95rem}
+footer{padding:22px 20px calc(26px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--muted);font-style:italic;font-weight:600}
+@media (max-width:520px){.card{padding:30px 22px}main{padding-top:28px}.btn{width:100%}}
+</style>
+</head>
+<body data-status="sucesso">
+<header>
+  <div class="nav">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+    <span class="brand"><b>Tá ConferidoPro</b><span>Sistemas de Gestão</span></span>
+  </div>
+</header>
+<main>
+  <section class="card">
+    <div class="icone" id="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></div>
+    <h1 id="titulo">Pagamento recebido!</h1>
+    <p class="lead" id="texto">Obrigado pela confiança! Enviamos os <strong>dados de acesso</strong> (link, usuário e senha provisória) para o <strong>email que você cadastrou na compra</strong>.</p>
+    <div class="aviso" id="aviso"><strong>Confira seu email</strong> — a mensagem pode levar alguns minutos. Não achou? Verifique também as pastas de <strong>spam / lixo eletrônico</strong> e promoções.</div>
+    <ol class="passos" id="passos">
+      <li><span><strong>Abra o email de boas-vindas</strong> da Tá ConferidoPro.</span></li>
+      <li><span><strong>Entre pelo link</strong> com o usuário e a senha provisória.</span></li>
+      <li><span><strong>Troque a senha</strong> no primeiro acesso e cadastre sua equipe.</span></li>
+    </ol>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Acabei%20de%20pagar%20e%20preciso%20de%20ajuda%20com%20o%20acesso." target="_blank" rel="noopener" data-umami-event="whatsapp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>Falar no WhatsApp</a>
+      <a class="btn btn-ghost" href="https://taconferidopro.com.br/">Voltar ao site</a>
+    </div>
+    <p class="suporte" id="suporte">Não chegou em uns 15 minutos? Chama a gente no WhatsApp <strong>(11) 95231-6451</strong> — quem atende você é quem construiu o sistema.</p>
+  </section>
+</main>
+<footer>Sistema não precisa ser complicado. Precisa ser eficiente.</footer>
+<script>
+(function(){
+  var status = new URLSearchParams(location.search).get("status") || "sucesso";
+  var estados = {
+    pendente: {
+      titulo: "Pagamento em análise",
+      texto: "Recebemos seu pedido e o pagamento ainda está sendo confirmado (no Pix, pode levar alguns minutos). <strong>Não pague de novo.</strong>",
+      aviso: "<strong>Assim que o pagamento confirmar</strong>, enviamos os dados de acesso para o <strong>email que você cadastrou na compra</strong>. Confira também spam / lixo eletrônico.",
+      icone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+      doc: "Pagamento em análise — Tá ConferidoPro"
+    },
+    falha: {
+      titulo: "Pagamento não concluído",
+      texto: "Algo não deu certo e <strong>nenhuma cobrança foi feita</strong>. Você pode tentar novamente ou falar com a gente para concluir de outro jeito (Pix, cartão ou parcelado).",
+      aviso: "<strong>Quer ajuda para finalizar?</strong> Chama no WhatsApp que a gente resolve junto com você.",
+      icone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+      doc: "Pagamento não concluído — Tá ConferidoPro"
+    },
+    assinatura: {
+      titulo: "Assinatura recebida!",
+      texto: "Obrigado pela confiança! Enviamos os <strong>dados de acesso</strong> (link, usuário e senha provisória) para o <strong>email que você cadastrou na compra</strong>. A cobrança mensal roda no cartão que você autorizou.",
+      aviso: "<strong>Confira seu email</strong> — a mensagem pode levar alguns minutos. Não achou? Verifique também as pastas de <strong>spam / lixo eletrônico</strong> e promoções.",
+      doc: "Assinatura recebida — Tá ConferidoPro"
+    }
+  };
+  var e = estados[status];
+  if (!e) return;
+  document.body.dataset.status = status;
+  document.title = e.doc;
+  document.getElementById("titulo").textContent = e.titulo;
+  document.getElementById("texto").innerHTML = e.texto;
+  document.getElementById("aviso").innerHTML = e.aviso;
+  if (e.icone) document.getElementById("icone").innerHTML = e.icone;
+  if (status === "falha") {
+    document.getElementById("passos").style.display = "none";
+    document.getElementById("suporte").textContent = "Suporte no WhatsApp (11) 95231-6451 — quem atende você é quem construiu o sistema.";
+  }
+})();
+</script>
+</body>
+</html>
