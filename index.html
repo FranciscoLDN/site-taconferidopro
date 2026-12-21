@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
-<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão com Assistente IA para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro. Atendimento online para todo o Brasil, com base em Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
+<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão com Analisar IA para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro. Atendimento online para todo o Brasil, com base em Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
 <link rel="icon" href="data:,">
 <title>Tá ConferidoPro — Sistemas de Gestão</title>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="edcd4a9d-54f7-4445-bad4-718b1d083bc0"></script>
@@ -230,7 +230,7 @@ section{padding:84px 0}
 .products-note{margin-top:22px;color:var(--muted);font-size:.93rem;font-weight:600;text-align:center}
 
 
-/* assistente ia */
+/* analisar ia */
 .ia-sec{padding-top:0}
 .ia-box{background:linear-gradient(150deg,#071a33,#0b2a4a 58%,#07332a);color:#eefaf2;border-radius:32px;padding:56px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:52px;align-items:center;position:relative;overflow:hidden}
 .ia-box::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 92% -10%,rgba(28,199,92,.32),transparent 65%);pointer-events:none}
@@ -239,7 +239,16 @@ section{padding:84px 0}
 .ia-box h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:18px 0 14px}
 .ia-box h2 .ia-green{color:#1cc75c}
 .ia-lead{color:#c3d9e8;font-weight:500;font-size:1.06rem;max-width:36rem}
-.ia-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.ia-plans{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 14px}
+.ia-plan{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:20px}
+.ia-plan.pro{border-color:rgba(28,199,92,.65);background:rgba(28,199,92,.12)}
+.ia-plan h3{font-size:1.08rem;font-weight:800;line-height:1.35;margin-bottom:12px}
+.ia-plan h3 .ia-green{color:#1cc75c}
+.ia-plan ul{list-style:none;display:grid;gap:9px}
+.ia-plan li{color:#c3d9e8;font-size:.92rem;font-weight:600;line-height:1.45;padding-left:22px;position:relative}
+.ia-plan li::before{content:"✓";position:absolute;left:0;color:#1cc75c;font-weight:800}
+.ia-plan .ia-note{margin-top:14px;color:#7ee8a8;font-weight:800;font-size:.9rem}
+.ia-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 28px}
 .ia-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
 .ia-item b{display:block;font-family:"Sora",sans-serif;font-size:1rem;margin-bottom:4px}
 .ia-item span{color:#a9c8ba;font-size:.9rem;font-weight:600;line-height:1.45;display:block}
@@ -249,7 +258,7 @@ section{padding:84px 0}
 .ia-shot{margin:0;text-align:center}
 .ia-shot img{width:min(340px,100%);height:auto;border-radius:24px;border:1px solid rgba(255,255,255,.22);box-shadow:0 28px 60px rgba(0,0,0,.45)}
 .ia-shot figcaption{margin-top:14px;color:#a9c8ba;font-size:.88rem;font-weight:700}
-@media (max-width:900px){.ia-box{grid-template-columns:minmax(0,1fr);padding:40px 28px;gap:36px}.ia-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.ia-box{grid-template-columns:minmax(0,1fr);padding:40px 28px;gap:36px}.ia-grid,.ia-plans{grid-template-columns:minmax(0,1fr)}}
 
 /* free tools */
 .free-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
@@ -439,7 +448,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
     </a>
     <nav class="nav-links" id="menu" aria-label="Navegação principal">
       <a href="#produtos">Produtos</a>
-      <a href="#assistente-ia">Assistente IA</a>
+      <a href="#analisar-ia">Analisar IA</a>
       <a href="#gratuitas">Gratuitas</a>
       <a href="#servicos">Serviços</a>
       <a href="#como-funciona">Como funciona</a>
@@ -611,7 +620,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas para o cliente</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Gerente + equipe de vendedores</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Comissões e caixa da empresa</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Assistente IA real (adicional por empresa)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Analisar IA incluído · Analisar IA PRO (adicional)</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20o%20ContemplaPro%20(R%24%20297%20%C3%BAnico%20ou%20R%24%2099%2Fm%C3%AAs)." target="_blank" rel="noopener" data-umami-event="whatsapp">Quero o ContemplaPro</a>
           <a class="btn btn-demo" href="https://contemplapro.vercel.app/#/demonstracao" target="_blank" rel="noopener" data-umami-event="demo" data-umami-event-produto="ContemplaPro">Ver demonstração</a>
@@ -622,29 +631,49 @@ footer{padding:44px 0 96px;color:var(--muted)}
   </section>
 
 
-  <!-- ASSISTENTE IA -->
-  <section class="ia-sec" id="assistente-ia">
+  <!-- ANALISAR IA -->
+  <section class="ia-sec" id="analisar-ia">
     <div class="wrap">
       <div class="ia-box rv">
         <div>
           <span class="ia-badge">✨ Novidade</span>
-          <h2>Assistente <span class="ia-green">IA</span> dentro do sistema</h2>
-          <p class="ia-lead">Não é um chat solto: a IA lê os dados da sua empresa, mostra o que fazer primeiro — e, com a sua autorização, executa dentro do sistema.</p>
-          <div class="ia-grid">
-            <div class="ia-item"><b>▶ Botão Executar</b><span>Em “O que fazer agora”, você autoriza e a IA faz: move a pendência de etapa, registra no histórico, cria o retorno e mostra ✓ Feito. Na cobrança, abre o WhatsApp do cliente do cadastro com a mensagem pronta.</span></div>
-            <div class="ia-item"><b>🧭 Pergunte e ela leva você</b><span>“Abrir cadastro da cliente Wagna”, “abrir a venda de Mario”, “contas a pagar, total do dia” — a IA vai direto à tela pedida, sem você caçar no menu.</span></div>
-            <div class="ia-item"><b>⏰ Lembretes que avisam</b><span>Peça “me lembra amanhã às 9h de ligar para Maria”: entra na agenda, avisa por email no horário e, no primeiro acesso do dia, sobe um aviso na tela com as pendências.</span></div>
-            <div class="ia-item"><b>📋 Resumo do dia</b><span>Contas vencidas, caixa, clientes parados e retornos — o que pede atenção hoje, sem abrir tela por tela.</span></div>
+          <h2>Analisar <span class="ia-green">IA</span> dentro do sistema</h2>
+          <p class="ia-lead">Não é um chat solto: a IA trabalha dentro do sistema, com os dados da sua empresa. O básico já vem no plano; a análise completa é o PRO.</p>
+          <div class="ia-plans">
+            <div class="ia-plan">
+              <h3>Analisar IA — incluído no plano</h3>
+              <ul>
+                <li>Comandos simples e navegação: “abrir cadastro da cliente…”, “abrir a venda de…”, “contas a pagar, total do dia”</li>
+                <li>Lembrete simples com aviso por email no horário: “me lembra amanhã às 9h de ligar para Maria”</li>
+                <li>Aviso de pendências no primeiro acesso do dia</li>
+              </ul>
+              <p class="ia-note">Não consome análises.</p>
+            </div>
+            <div class="ia-plan pro">
+              <h3>Analisar IA <span class="ia-green">PRO</span> — adicional por empresa</h3>
+              <ul>
+                <li>Análises e perguntas complexas sobre a empresa</li>
+                <li>Botão Executar: move a pendência e o funil, e abre o WhatsApp pronto</li>
+                <li>Resumo inteligente: o que fazer primeiro hoje</li>
+              </ul>
+              <p class="ia-note">Limite mensal de análises.</p>
+            </div>
           </div>
-          <p class="ia-honest"><strong>Como funciona, sem letra miúda:</strong> no <strong>ContemplaPro</strong> a IA já é real, ativada como adicional por empresa, com limite mensal de uso — gerente vê a empresa, vendedor só os dados dele. Nas demonstrações dos demais sistemas, o Assistente IA é um <strong>modelo, somente com informações do modelo</strong>; no plano pago, com o adicional ativado, trabalha a partir dos dados reais da empresa. Ela nunca envia mensagem sozinha, nunca apaga nem marca pago/recebido: prepara, você confere e envia um a um.</p>
+          <div class="ia-grid">
+            <div class="ia-item"><b>▶ Botão Executar · PRO</b><span>Em “O que fazer agora”, você autoriza e a IA faz: move a pendência de etapa, registra no histórico, cria o retorno e mostra ✓ Feito. Na cobrança, abre o WhatsApp do cliente do cadastro com a mensagem pronta.</span></div>
+            <div class="ia-item"><b>🧭 Pergunte e ela leva você</b><span>“Abrir cadastro da cliente Wagna”, “abrir a venda de Mario”, “contas a pagar, total do dia” — a IA vai direto à tela pedida, sem você caçar no menu.</span></div>
+            <div class="ia-item"><b>⏰ Lembretes e aviso do dia</b><span>Peça “me lembra amanhã às 9h de ligar para Maria”: entra na agenda, avisa por email no horário e, no primeiro acesso do dia, sobe um aviso na tela com as pendências.</span></div>
+            <div class="ia-item"><b>📋 Resumo inteligente · PRO</b><span>Contas vencidas, caixa, clientes parados e retornos — o que pede atenção hoje, sem abrir tela por tela.</span></div>
+          </div>
+          <p class="ia-honest"><strong>Como funciona, sem letra miúda:</strong> no <strong>ContemplaPro</strong> o Analisar IA já vem no plano e o Analisar IA PRO já é real, ativado como adicional por empresa, com limite mensal de análises — gerente vê a empresa, vendedor só os dados dele. Nas demonstrações dos demais sistemas, é um <strong>modelo, somente com informações do modelo</strong>; no plano pago, com o adicional ativado, trabalha a partir dos dados reais da empresa. Ela nunca envia mensagem sozinha, nunca apaga nem marca pago/recebido: prepara, você confere e envia um a um.</p>
           <div class="ia-ctas">
-            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Assistente%20IA%20dos%20sistemas%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener" data-umami-event="whatsapp">Quero conhecer a IA</a>
+            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Analisar%20IA%20e%20o%20Analisar%20IA%20PRO%20dos%20sistemas%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener" data-umami-event="whatsapp">Quero conhecer a IA</a>
             <a class="btn btn-demo" href="https://contemplapro.vercel.app/#/demonstracao" target="_blank" rel="noopener" data-umami-event="demo" data-umami-event-produto="ContemplaPro IA">Ver no ContemplaPro</a>
           </div>
         </div>
         <figure class="ia-shot">
-          <img src="prints/assistente-ia.png" alt="Tela do Assistente IA com agentes de acompanhamento e lembrete criado" width="840" height="1800" loading="lazy">
-          <figcaption>Assistente IA e agentes de acompanhamento — tela da demonstração</figcaption>
+          <img src="prints/assistente-ia.png" alt="Tela do Analisar IA com agentes de acompanhamento e lembrete criado" width="780" height="1688" loading="lazy">
+          <figcaption>Analisar IA e agentes de acompanhamento — tela da demonstração</figcaption>
         </figure>
       </div>
     </div>
@@ -787,8 +816,8 @@ footer{padding:44px 0 96px;color:var(--muted)}
         </details>
 
         <details>
-          <summary>Como funciona o Assistente IA?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
-          <p class="a">Ele resume o dia e aponta o que fazer primeiro. Com o botão Executar, você autoriza e a IA faz dentro do sistema: move a pendência de etapa, registra no histórico e cria o retorno, mostrando ✓ Feito; na cobrança, abre o WhatsApp do cliente com a mensagem pronta. Você também pode pedir “abrir o cadastro da cliente” ou “contas a pagar, total do dia” e ela leva você direto à tela. Lembretes entram na agenda, avisam por email no horário e aparecem num aviso no primeiro acesso do dia. No ContemplaPro a IA já é real, como adicional por empresa com limite mensal; nas demonstrações dos demais sistemas ela é um modelo, somente com informações do modelo. Nada é enviado sozinho e nada é marcado pago ou recebido sem você: a IA prepara, você confere e envia.</p>
+          <summary>Como funciona o Analisar IA e o Analisar IA PRO?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">São dois níveis. O <strong>Analisar IA — incluído no plano</strong> faz comandos simples e navegação (“abrir cadastro da cliente…”, “abrir a venda de…”, “contas a pagar, total do dia”), cria lembrete simples com aviso por email no horário e mostra o aviso de pendências no primeiro acesso do dia — não consome análises. O <strong>Analisar IA PRO — adicional por empresa</strong> faz análises e perguntas complexas, traz o resumo inteligente do que fazer primeiro e o botão Executar: você autoriza e a IA move a pendência e o funil, registra no histórico, cria o retorno e mostra ✓ Feito; na cobrança, abre o WhatsApp do cliente com a mensagem pronta. O PRO tem limite mensal de análises. No ContemplaPro o PRO já é real; nas demonstrações dos demais sistemas é um modelo, somente com informações do modelo. Gerente vê a empresa, vendedor só os dados dele. Nada é enviado sozinho, nada é apagado e nada é marcado pago ou recebido sem você: a IA prepara, você confere e envia um a um.</p>
         </details>
         <details>
           <summary>Como peço uma proposta?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
