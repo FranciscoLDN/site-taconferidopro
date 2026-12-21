@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
-<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro. Atendimento online para todo o Brasil, com base em Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
+<meta name="description" content="Tá ConferidoPro — Sistemas de Gestão com Assistente IA para pequenas e médias empresas, imobiliárias e equipes de consórcio, por Francisco Leite, especialista financeiro. Atendimento online para todo o Brasil, com base em Jundiaí/SP. Sistema não precisa ser complicado. Precisa ser eficiente.">
 <link rel="icon" href="data:,">
 <title>Tá ConferidoPro — Sistemas de Gestão</title>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="edcd4a9d-54f7-4445-bad4-718b1d083bc0"></script>
@@ -229,6 +229,28 @@ section{padding:84px 0}
 .card .alt-link{display:block;text-align:center;margin-top:12px;font-weight:800;font-size:.92rem;color:var(--green);padding:8px;min-height:40px}
 .products-note{margin-top:22px;color:var(--muted);font-size:.93rem;font-weight:600;text-align:center}
 
+
+/* assistente ia */
+.ia-sec{padding-top:0}
+.ia-box{background:linear-gradient(150deg,#071a33,#0b2a4a 58%,#07332a);color:#eefaf2;border-radius:32px;padding:56px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:52px;align-items:center;position:relative;overflow:hidden}
+.ia-box::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 92% -10%,rgba(28,199,92,.32),transparent 65%);pointer-events:none}
+.ia-box>*{position:relative;min-width:0}
+.ia-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(28,199,92,.16);border:1px solid rgba(28,199,92,.55);color:#7ee8a8;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.ia-box h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:800;margin:18px 0 14px}
+.ia-box h2 .ia-green{color:#1cc75c}
+.ia-lead{color:#c3d9e8;font-weight:500;font-size:1.06rem;max-width:36rem}
+.ia-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.ia-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.ia-item b{display:block;font-family:"Sora",sans-serif;font-size:1rem;margin-bottom:4px}
+.ia-item span{color:#a9c8ba;font-size:.9rem;font-weight:600;line-height:1.45;display:block}
+.ia-honest{background:rgba(255,255,255,.08);border-left:4px solid #1cc75c;border-radius:12px;padding:16px 18px;font-weight:600;font-size:.96rem;line-height:1.55;color:#e6f4ec}
+.ia-honest strong{color:#7ee8a8}
+.ia-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ia-shot{margin:0;text-align:center}
+.ia-shot img{width:min(340px,100%);height:auto;border-radius:24px;border:1px solid rgba(255,255,255,.22);box-shadow:0 28px 60px rgba(0,0,0,.45)}
+.ia-shot figcaption{margin-top:14px;color:#a9c8ba;font-size:.88rem;font-weight:700}
+@media (max-width:900px){.ia-box{grid-template-columns:minmax(0,1fr);padding:40px 28px;gap:36px}.ia-grid{grid-template-columns:minmax(0,1fr)}}
+
 /* free tools */
 .free-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .free-card{
@@ -417,6 +439,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
     </a>
     <nav class="nav-links" id="menu" aria-label="Navegação principal">
       <a href="#produtos">Produtos</a>
+      <a href="#assistente-ia">Assistente IA</a>
       <a href="#gratuitas">Gratuitas</a>
       <a href="#servicos">Serviços</a>
       <a href="#como-funciona">Como funciona</a>
@@ -588,12 +611,42 @@ footer{padding:44px 0 96px;color:var(--muted)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas para o cliente</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Gerente + equipe de vendedores</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Comissões e caixa da empresa</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Assistente IA real (adicional por empresa)</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20o%20ContemplaPro%20(R%24%20297%20%C3%BAnico%20ou%20R%24%2099%2Fm%C3%AAs)." target="_blank" rel="noopener" data-umami-event="whatsapp">Quero o ContemplaPro</a>
           <a class="btn btn-demo" href="https://contemplapro.vercel.app/#/demonstracao" target="_blank" rel="noopener" data-umami-event="demo" data-umami-event-produto="ContemplaPro">Ver demonstração</a>
         </article>
       </div>
       <p class="products-note">O valor final depende do tamanho da operação. Chama no WhatsApp que a gente define junto, sem compromisso.</p>
+    </div>
+  </section>
+
+
+  <!-- ASSISTENTE IA -->
+  <section class="ia-sec" id="assistente-ia">
+    <div class="wrap">
+      <div class="ia-box rv">
+        <div>
+          <span class="ia-badge">✨ Novidade</span>
+          <h2>Assistente <span class="ia-green">IA</span> dentro do sistema</h2>
+          <p class="ia-lead">Não é um chat solto: a IA lê os dados da sua empresa no sistema e ajuda a decidir o que fazer primeiro — contas, caixa, clientes, agenda e cobrança.</p>
+          <div class="ia-grid">
+            <div class="ia-item"><b>Resumo do dia</b><span>O que pede atenção hoje, sem abrir tela por tela.</span></div>
+            <div class="ia-item"><b>Contas e caixa</b><span>Vencidos, próximos vencimentos e cobrança sugerida pronta para conferir.</span></div>
+            <div class="ia-item"><b>Clientes e agenda</b><span>Quem está parado, retornos vencidos e quem priorizar na semana.</span></div>
+            <div class="ia-item"><b>Agentes de acompanhamento</b><span>Peça “me lembra amanhã às 9h de ligar para Maria” e o lembrete entra na agenda, com alertas dentro do sistema.</span></div>
+          </div>
+          <p class="ia-honest"><strong>Como funciona, sem letra miúda:</strong> no <strong>ContemplaPro</strong> a IA já é real, ativada como adicional por empresa, com limite mensal de uso — gerente vê a empresa, vendedor só os dados dele. Nas demonstrações dos demais sistemas, o Assistente IA é um <strong>modelo, somente com informações do modelo</strong>; no plano pago, com o adicional ativado, a resposta passa a ser gerada a partir dos dados reais da empresa. A IA sugere e prepara — quem confere e envia é você.</p>
+          <div class="ia-ctas">
+            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Assistente%20IA%20dos%20sistemas%20da%20T%C3%A1%20ConferidoPro." target="_blank" rel="noopener" data-umami-event="whatsapp">Quero conhecer a IA</a>
+            <a class="btn btn-demo" href="https://contemplapro.vercel.app/#/demonstracao" target="_blank" rel="noopener" data-umami-event="demo" data-umami-event-produto="ContemplaPro IA">Ver no ContemplaPro</a>
+          </div>
+        </div>
+        <figure class="ia-shot">
+          <img src="prints/assistente-ia.png" alt="Tela do Assistente IA com agentes de acompanhamento e lembrete criado" width="840" height="1800" loading="lazy">
+          <figcaption>Assistente IA e agentes de acompanhamento — tela da demonstração</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -731,6 +784,11 @@ footer{padding:44px 0 96px;color:var(--muted)}
         <details>
           <summary>Meu negócio é diferente. Dá para adaptar?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
           <p class="a">Dá. Os sistemas partem de um modelo pronto e são ajustados ao seu processo — inclusive transformando a planilha que você já usa em sistema.</p>
+        </details>
+
+        <details>
+          <summary>Como funciona o Assistente IA?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="a">Ele resume o dia, aponta contas e retornos que pedem atenção, sugere cobrança e cria lembretes de acompanhamento. No ContemplaPro a IA já é real, como adicional ativado por empresa com limite mensal. Nas demonstrações dos demais sistemas ela é um modelo, somente com informações do modelo — no plano pago, com o adicional, responde a partir dos dados reais da empresa. Nada é enviado sozinho: a IA prepara, você confere e envia.</p>
         </details>
         <details>
           <summary>Como peço uma proposta?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
