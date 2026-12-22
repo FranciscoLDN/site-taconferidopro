@@ -215,6 +215,10 @@ section{padding:84px 0}
 .featured .launch{background:rgba(198,241,109,.16);color:var(--lime)}
 .plan-users{margin-top:10px;font-size:.88rem;font-weight:700;line-height:1.45;color:var(--muted)}
 .featured .plan-users{color:var(--on-deep-muted)}
+.audience{margin-top:14px;padding:12px 13px;border-radius:12px;background:color-mix(in srgb,var(--green) 8%,transparent);color:var(--muted);font-size:.88rem;font-weight:600;line-height:1.45}
+.audience strong{color:var(--green);font-weight:800}
+.featured .audience{background:rgba(255,255,255,.09);color:var(--on-deep-muted)}
+.featured .audience strong{color:var(--lime)}
 .card ul{list-style:none;margin:18px 0 24px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:.95rem;font-weight:600}
 .featured ul{border-top-color:rgba(255,255,255,.16)}
 .card li{display:flex;gap:10px;align-items:flex-start}
@@ -228,6 +232,60 @@ section{padding:84px 0}
 .featured .btn-demo:hover{background:rgba(198,241,109,.12);border-color:var(--lime)}
 .card .alt-link{display:block;text-align:center;margin-top:12px;font-weight:800;font-size:.92rem;color:var(--green);padding:8px;min-height:40px}
 .products-note{margin-top:22px;color:var(--muted);font-size:.93rem;font-weight:600;text-align:center}
+
+/* planos individuais em preparação */
+.solo-sec{padding-top:0}
+.solo-head{max-width:54rem}
+.solo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.solo-card{
+  min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 28px;display:flex;flex-direction:column;position:relative;
+}
+.solo-card .solo-tag{
+  position:absolute;top:-13px;left:22px;background:var(--lime);color:#0b222b;
+  font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px;
+}
+.solo-card h3{font-size:1.45rem;font-weight:800}
+.solo-card .for{color:var(--muted);font-size:.95rem;font-weight:700;margin-top:5px}
+.solo-card .solo-lead{margin-top:16px;color:var(--muted);font-size:1rem;font-weight:600;line-height:1.55}
+.solo-card ul{list-style:none;margin:18px 0 24px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:.95rem;font-weight:600}
+.solo-card li{display:flex;gap:10px;align-items:flex-start}
+.solo-card li svg{width:18px;height:18px;color:var(--green);flex:none;margin-top:2px}
+.solo-actions{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.solo-actions .btn{width:100%}
+.solo-note{
+  margin-top:22px;background:color-mix(in srgb,var(--green) 8%,transparent);
+  border:1px solid color-mix(in srgb,var(--green) 35%,var(--line));
+  border-radius:16px;padding:17px 20px;color:var(--muted);font-weight:650;line-height:1.55;
+}
+.solo-note strong{color:var(--ink)}
+.trust-box{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px}
+.trust-head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:22px}
+.trust-head h3{font-size:1.45rem}
+.trust-head p{color:var(--muted);font-weight:600;max-width:42rem;margin-top:6px}
+.trust-links{display:flex;flex-wrap:wrap;gap:10px}
+.trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.trust-card{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:18px}
+.trust-card h4{font-family:"Sora",sans-serif;font-size:1rem;margin:0 0 8px}
+.trust-card p{color:var(--muted);font-size:.94rem;font-weight:600}
+.trust-card strong{color:var(--ink)}
+.payment-box{margin-top:34px;background:linear-gradient(150deg,#07332a,#0b222b);color:var(--on-deep);border-radius:24px;padding:30px;position:relative;overflow:hidden}
+.payment-box::before{content:"";position:absolute;inset:0;background:radial-gradient(480px 260px at 96% -20%,rgba(23,201,100,.32),transparent 65%);pointer-events:none}
+.payment-box>*{position:relative}
+.payment-head{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;justify-content:space-between;margin-bottom:22px}
+.payment-kicker{font-family:"IBM Plex Mono",monospace;font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+.payment-head h3{font-size:1.55rem;margin-top:8px;max-width:34rem}
+.payment-head p{color:var(--on-deep-muted);font-weight:600;max-width:46rem;margin-top:8px}
+.payment-head p strong{color:#fff}
+.payment-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(198,241,109,.14);border:1px solid rgba(198,241,109,.55);color:var(--lime);font-weight:800;padding:10px 15px;border-radius:999px;white-space:nowrap}
+.payment-badge svg{width:20px;height:20px;flex:none}
+.payment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.payment-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px}
+.payment-card h4{font-family:"Sora",sans-serif;font-size:1rem;margin:0 0 8px;color:#fff}
+.payment-card p{color:var(--on-deep-muted);font-size:.94rem;font-weight:600}
+.payment-card strong{color:var(--lime)}
+.payment-note{margin-top:18px;background:rgba(255,255,255,.08);border-left:4px solid var(--lime);border-radius:12px;padding:14px 16px;color:var(--on-deep);font-weight:700;font-size:.95rem}
 
 
 /* analisar ia */
@@ -433,6 +491,15 @@ footer{padding:44px 0 96px;color:var(--muted)}
   .nav .btn{display:none}
   .menu-btn{display:grid}
   .products{grid-template-columns:minmax(0,1fr)}
+  .solo-grid{grid-template-columns:minmax(0,1fr)}
+  .solo-card{padding:28px 22px}
+  .solo-actions{grid-template-columns:minmax(0,1fr)}
+  .trust-box{padding:24px 20px}
+  .trust-grid{grid-template-columns:minmax(0,1fr)}
+  .trust-links .btn{flex:1 1 100%}
+  .payment-box{padding:24px 20px}
+  .payment-grid{grid-template-columns:minmax(0,1fr)}
+  .payment-badge{white-space:normal}
   .free-grid{grid-template-columns:minmax(0,1fr)}
   .card.featured{order:-1}
   .how-grid{grid-template-columns:minmax(0,1fr)}
@@ -553,7 +620,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
   <div class="strip">
     <div class="wrap strip-grid">
       <div class="stat"><b>16+ anos</b><span>de experiência financeira</span></div>
-      <div class="stat"><b>4 produtos</b><span>para cada tamanho de empresa</span></div>
+      <div class="stat"><b>4 produtos</b><span>para empresas e equipes de venda</span></div>
       <div class="stat"><b>Todo o Brasil</b><span>atendimento online · base em Jundiaí/SP</span></div>
       <div class="stat"><b>Direto</b><span>suporte no WhatsApp, sem robô</span></div>
     </div>
@@ -565,7 +632,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
       <div class="sec-head rv">
         <span class="kicker">Produtos</span>
         <h2>Um sistema para cada operação</h2>
-        <p>Preço claro, sem surpresa. Escolha pelo tamanho da sua empresa — e cresça sem trocar de sistema.</p>
+        <p><strong>ContemplaPro e ImobPro</strong> são para consórcio e imobiliárias, do gerente à equipe. <strong>Gestão Essencial e Gestão Pro</strong> atendem empresas em geral: pequenas no Essencial; pequenas e médias no Pro.</p>
       </div>
 
       <div class="products">
@@ -577,6 +644,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
           <p class="price"><span class="cur">R$</span><span class="val">79</span><span class="per">/mês</span></p>
           <span class="launch">preço de lançamento</span>
           <p class="plan-users">Gerente/dono + profissionais na agenda</p>
+          <p class="audience"><strong>Exemplos:</strong> salões de beleza, barbearias, estética, consultórios, clínicas pequenas e prestadores de serviço com agenda.</p>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Caixa e fluxo de caixa</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Contas a pagar e receber</li>
@@ -593,10 +661,11 @@ footer{padding:44px 0 96px;color:var(--muted)}
           <a class="card-shot" href="https://gestao-pro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — Gestão Pro" data-umami-event="demo" data-umami-event-produto="Gestão Pro"><img src="prints/gestao-pro.png" alt="Tela do Gestão Pro: painel do mês com entradas, saídas, saldo e contas atrasadas para cobrar" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/><path d="M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></svg></span>
           <h3>Gestão Pro</h3>
-          <p class="for">Para médias empresas</p>
+          <p class="for">Para pequenas e médias empresas</p>
           <p class="price"><span class="cur">R$</span><span class="val">229–329</span><span class="per">/mês</span></p>
           <span class="launch">preço de lançamento</span>
           <p class="plan-users">Gerente + equipe com permissões · Analisar IA PRO incluída</p>
+          <p class="audience"><strong>Exemplos:</strong> empresas de serviços com equipe, comércios e lojas com equipe e escritórios.</p>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Tudo do Essencial</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Equipe com acessos e permissões</li>
@@ -612,10 +681,11 @@ footer{padding:44px 0 96px;color:var(--muted)}
           <a class="card-shot" href="https://imobpro-taconferidopro.vercel.app" target="_blank" rel="noopener" aria-label="Ver demonstração — ImobPro Imobiliária" data-umami-event="demo" data-umami-event-produto="ImobPro Imobiliária"><img src="prints/imobpro-imobiliaria.png" alt="Tela do ImobPro Imobiliária: painel com leads sem retorno, imóveis disponíveis e funil de vendas" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
           <h3>ImobPro Imobiliária</h3>
-          <p class="for">Para imobiliárias e corretores</p>
+          <p class="for">Para imobiliárias — gerente e corretores</p>
           <p class="price"><span class="cur">R$</span><span class="val">179–279</span><span class="per">/mês</span></p>
           <span class="launch">preço de lançamento</span>
           <p class="plan-users">R$ 179/mês: gerente + até 2 corretores · R$ 279/mês: gerente + até 9 corretores · Analisar IA PRO incluída</p>
+          <p class="audience"><strong>Exemplos:</strong> imobiliárias de vendas e locação com equipe de corretores.</p>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Imóveis e clientes organizados</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Leads, agenda e retornos</li>
@@ -632,10 +702,11 @@ footer{padding:44px 0 96px;color:var(--muted)}
           <a class="card-shot" href="https://contemplapro.vercel.app/#/demonstracao" target="_blank" rel="noopener" aria-label="Ver demonstração — ContemplaPro" data-umami-event="demo" data-umami-event-produto="ContemplaPro"><img src="prints/contemplapro.png" alt="Demonstração do ContemplaPro: painel do gerente com dados de exemplo, saudação e notícias do mercado" width="1280" height="800" loading="lazy"></a>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span>
           <h3>ContemplaPro</h3>
-          <p class="for">Para equipes de consórcio</p>
+          <p class="for">Para empresas de consórcio — gerente e vendedores</p>
           <p class="price"><span class="cur">R$</span><span class="val">397</span><span class="per">único ou R$ 129/mês</span></p>
           <span class="launch">preço de lançamento</span>
           <p class="plan-users">Gerente + até 10 vendedores · você escolhe: pagamento único ou mensalidade</p>
+          <p class="audience"><strong>Exemplos:</strong> representantes e escritórios que vendem consórcio com equipe.</p>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Simulador de consórcio completo</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas para o cliente</li>
@@ -649,9 +720,131 @@ footer{padding:44px 0 96px;color:var(--muted)}
         </article>
       </div>
       <p class="products-note">O valor final depende do tamanho da operação. Chama no WhatsApp que a gente define junto, sem compromisso.</p>
+
+      <div class="payment-box rv" id="pagamento" aria-labelledby="pagamento-titulo">
+        <div class="payment-head">
+          <div>
+            <span class="payment-kicker">Formas de pagamento</span>
+            <h3 id="pagamento-titulo">Pagamento pelo Mercado Pago, com mais segurança para você</h3>
+            <p>A contratação começa pelo WhatsApp. O pagamento é feito em ambiente do Mercado Pago: os dados do seu cartão <strong>não ficam com a Tá ConferidoPro</strong> e você recebe a confirmação/comprovante.</p>
+          </div>
+          <span class="payment-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> Ambiente de pagamento</span>
+        </div>
+        <div class="payment-grid">
+          <article class="payment-card">
+            <h4>Pix</h4>
+            <p>Pagamento à vista.</p>
+          </article>
+          <article class="payment-card">
+            <h4>Cartão de crédito</h4>
+            <p><strong>Parcelamento em até 6x</strong>, conforme as condições exibidas na tela de pagamento e pelo seu cartão.</p>
+          </article>
+          <article class="payment-card">
+            <h4>Planos mensais</h4>
+            <p><strong>Assinatura/recorrência</strong> autorizada por você na contratação, conforme a proposta aceita.</p>
+          </article>
+        </div>
+        <p class="payment-note">Nunca envie o número completo do cartão pelo WhatsApp ou e-mail. Antes de confirmar, confira valor, plano e condições na tela de pagamento.</p>
+      </div>
+
+      <div class="trust-box rv" aria-labelledby="privacidade-termos-titulo">
+        <div class="trust-head">
+          <div>
+            <h3 id="privacidade-termos-titulo">Privacidade e termos — sem letra miúda escondida</h3>
+            <p>Onde seus dados ficam depende do produto. Leia antes de usar uma demonstração ou ferramenta gratuita como sistema definitivo.</p>
+          </div>
+          <div class="trust-links">
+            <a class="btn btn-ghost" href="privacidade.html">Privacidade e LGPD</a>
+            <a class="btn btn-ghost" href="termos.html">Termos de Uso</a>
+          </div>
+        </div>
+        <div class="trust-grid">
+          <article class="trust-card">
+            <h4>Demonstrações</h4>
+            <p><strong>Gestão Essencial, Gestão Pro e ImobPro Imobiliária:</strong> dados de exemplo só neste aparelho. São para conhecer o sistema, não para guardar a operação definitiva.</p>
+          </article>
+          <article class="trust-card">
+            <h4>Ferramentas gratuitas locais</h4>
+            <p>Os dados ficam <strong>só no seu aparelho</strong>. Faça a exportação quando a ferramenta oferecer essa opção e guarde o código de recuperação, quando houver.</p>
+          </article>
+          <article class="trust-card">
+            <h4>ContemplaPro contratado</h4>
+            <p>Dados guardados <strong>na nuvem</strong>, com login por empresa e usuário e exportação de relatórios em PDF/Excel.</p>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 
+
+  <!-- CORRETOR IMOBILIÁRIO, ESPECIALISTA EM CONSÓRCIO E VENDEDORES AUTÔNOMOS -->
+  <section class="solo-sec" id="autonomos">
+    <div class="wrap">
+      <div class="sec-head solo-head rv">
+        <span class="kicker">Planos individuais</span>
+        <h2>Para quem vende por conta própria</h2>
+        <p><strong>Corretor imobiliário, Especialista em consórcio e Vendedor autônomo:</strong> chega de planilha, caderno e cliente perdido no WhatsApp.</p>
+      </div>
+
+      <div class="solo-grid">
+        <article class="solo-card rv">
+          <span class="solo-tag">Em preparação</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+          <h3>ImobPro Corretor Autônomo</h3>
+          <p class="for">Para corretor imobiliário</p>
+          <p class="solo-lead">Seus leads, imóveis, visitas e propostas organizados para nenhum retorno esfriar no caderno ou no WhatsApp.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Leads, funil e histórico</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Imóveis do próprio corretor</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Agenda de visitas, retornos e WhatsApp pronto</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas e sua comissão</li>
+          </ul>
+          <div class="solo-actions">
+            <a class="btn btn-demo" href="https://corretorpro-plum.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ImobPro Corretor Autônomo">Ver modelo</a>
+            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20corretor%20imobili%C3%A1rio%20aut%C3%B4nomo%20e%20tenho%20interesse%20no%20ImobPro%20Corretor%20Aut%C3%B4nomo%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
+          </div>
+        </article>
+
+        <article class="solo-card rv">
+          <span class="solo-tag">Em preparação</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span>
+          <h3>ContemplaPro Especialista</h3>
+          <p class="for">Para especialista em consórcio</p>
+          <p class="solo-lead">Sua carteira organizada sem depender de planilha: clientes, simulação, proposta, retornos e comissão em um só lugar.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Clientes, funil e histórico</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Simulação e proposta para o cliente</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Agenda de retornos, ligações e WhatsApp pronto</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Vendas, pós-venda e sua comissão</li>
+          </ul>
+          <div class="solo-actions">
+            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ContemplaPro Especialista">Ver modelo</a>
+            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20especialista%20em%20cons%C3%B3rcio%20e%20tenho%20interesse%20no%20ContemplaPro%20Especialista%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
+          </div>
+        </article>
+
+        <article class="solo-card rv">
+          <span class="solo-tag">Em preparação</span>
+          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M17.5 15.3c1.7.7 2.7 2.2 3 4.7"/></svg></span>
+          <h3>CRM do Vendedor Autônomo</h3>
+          <p class="for">Para vendedor autônomo</p>
+          <p class="solo-lead">Clientes, retornos, vendas e comissão organizados para você vender sem depender de planilha ou caderno.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Clientes, funil e histórico</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Agenda de retornos e WhatsApp pronto</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Vendas e acompanhamento</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Sua comissão organizada</li>
+          </ul>
+          <div class="solo-actions">
+            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="CRM do Vendedor Autônomo">Ver modelo</a>
+            <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20vendedor%20aut%C3%B4nomo%20e%20tenho%20interesse%20no%20CRM%20do%20Vendedor%20Aut%C3%B4nomo%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="solo-note rv"><strong>Como fica:</strong> a ferramenta gratuita continua só no seu aparelho, para começar agora. O plano individual está em preparação para ter login próprio, dados na nuvem e Analisar IA PRO — sem gerente, sem equipe e sem financeiro da empresa.</p>
+    </div>
+  </section>
 
   <!-- IA INTEGRADA -->
   <section class="ia-sec" id="analisar-ia">
@@ -883,6 +1076,9 @@ footer{padding:44px 0 96px;color:var(--muted)}
       <a href="#servicos">Serviços</a>
       <a href="#sobre">Sobre</a>
       <a href="https://contemplapro.vercel.app" target="_blank" rel="noopener">ContemplaPro</a>
+      <a href="#pagamento">Pagamento</a>
+      <a href="privacidade.html">Privacidade e LGPD</a>
+      <a href="termos.html">Termos de Uso</a>
       <a href="https://wa.me/5511952316451" target="_blank" rel="noopener" data-umami-event="whatsapp">WhatsApp</a>
       <a href="https://instagram.com/taconferidopro" target="_blank" rel="noopener" data-umami-event="instagram">Instagram</a>
       <a href="mailto:contato@taconferidopro.com.br">contato@taconferidopro.com.br</a>
