@@ -254,6 +254,8 @@ section{padding:84px 0}
 .solo-card li svg{width:18px;height:18px;color:var(--green);flex:none;margin-top:2px}
 .solo-actions{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .solo-actions .btn{width:100%}
+.solo-free{display:block;text-align:center;margin-top:12px;font-weight:800;color:var(--blue);text-decoration:none}
+.solo-free:hover{text-decoration:underline}
 .solo-note{
   margin-top:22px;background:color-mix(in srgb,var(--green) 8%,transparent);
   border:1px solid color-mix(in srgb,var(--green) 35%,var(--line));
@@ -337,7 +339,7 @@ section{padding:84px 0}
 @media (max-width:900px){.ia-box{grid-template-columns:minmax(0,1fr);padding:40px 28px;gap:36px}.ia-grid,.ia-plans{grid-template-columns:minmax(0,1fr)}.ia-badge{font-size:.66rem;letter-spacing:.11em;padding:8px 12px}}
 
 /* free tools */
-.free-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.free-grid{display:grid;grid-template-columns:minmax(0,520px);justify-content:center;gap:18px;align-items:stretch}
 .free-card{
   background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 24px;display:flex;flex-direction:column;position:relative;
@@ -800,9 +802,10 @@ footer{padding:44px 0 96px;color:var(--muted)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Propostas e sua comissão</li>
           </ul>
           <div class="solo-actions">
-            <a class="btn btn-demo" href="https://corretorpro-plum.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ImobPro Corretor Autônomo">Ver modelo</a>
+            <a class="btn btn-demo" href="https://corretorpro-plum.vercel.app/?demonstracao=1&amp;modelo=corretor" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ImobPro Corretor Autônomo">Ver demonstração</a>
             <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20corretor%20imobili%C3%A1rio%20aut%C3%B4nomo%20e%20tenho%20interesse%20no%20ImobPro%20Corretor%20Aut%C3%B4nomo%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
           </div>
+          <a class="solo-free" href="https://corretorpro-plum.vercel.app" target="_blank" rel="noopener" data-umami-event="gratis" data-umami-event-produto="ImobPro Corretor Autônomo gratuito">Começar grátis neste aparelho →</a>
         </article>
 
         <article class="solo-card rv">
@@ -818,9 +821,10 @@ footer{padding:44px 0 96px;color:var(--muted)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Vendas, pós-venda e sua comissão</li>
           </ul>
           <div class="solo-actions">
-            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ContemplaPro Especialista">Ver modelo</a>
+            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app/?demonstracao=1&amp;modelo=especialista" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="ContemplaPro Especialista">Ver demonstração</a>
             <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20especialista%20em%20cons%C3%B3rcio%20e%20tenho%20interesse%20no%20ContemplaPro%20Especialista%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
           </div>
+          <a class="solo-free" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="gratis" data-umami-event-produto="ContemplaPro Especialista gratuito">Começar grátis neste aparelho →</a>
         </article>
 
         <article class="solo-card rv">
@@ -836,13 +840,14 @@ footer{padding:44px 0 96px;color:var(--muted)}
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Sua comissão organizada</li>
           </ul>
           <div class="solo-actions">
-            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="CRM do Vendedor Autônomo">Ver modelo</a>
+            <a class="btn btn-demo" href="https://crm-vendedor-taconferidopro.vercel.app/?demonstracao=1&amp;modelo=autonomo" target="_blank" rel="noopener" data-umami-event="modelo" data-umami-event-produto="CRM do Vendedor Autônomo">Ver demonstração</a>
             <a class="btn btn-wa" href="https://wa.me/5511952316451?text=Ol%C3%A1!%20Sou%20vendedor%20aut%C3%B4nomo%20e%20tenho%20interesse%20no%20CRM%20do%20Vendedor%20Aut%C3%B4nomo%2C%20plano%20individual%20em%20prepara%C3%A7%C3%A3o.%20Pode%20me%20avisar%20quando%20estiver%20pronto%3F" target="_blank" rel="noopener" data-umami-event="whatsapp">Tenho interesse</a>
           </div>
+          <a class="solo-free" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="gratis" data-umami-event-produto="CRM do Vendedor Autônomo gratuito">Começar grátis neste aparelho →</a>
         </article>
       </div>
 
-      <p class="solo-note rv"><strong>Como fica:</strong> a ferramenta gratuita continua só no seu aparelho, para começar agora. O plano individual está em preparação para ter login próprio, dados na nuvem e Analisar IA PRO — sem gerente, sem equipe e sem financeiro da empresa.</p>
+      <p class="solo-note rv"><strong>Como fica:</strong> veja a demonstração com Analisar IA PRO de modelo ou comece grátis agora, só neste aparelho. O plano individual está em preparação para ter login próprio, dados na nuvem e Analisar IA PRO real — sem gerente, sem equipe e sem financeiro da empresa.</p>
     </div>
   </section>
 
@@ -906,26 +911,10 @@ footer{padding:44px 0 96px;color:var(--muted)}
       <div class="sec-head rv">
         <span class="kicker">Ferramentas gratuitas</span>
         <h2>Comece sem pagar nada</h2>
-        <p>Três ferramentas grátis para usar agora, direto no navegador.</p>
+        <p>Controle seu caixa agora, direto no navegador. Corretor, especialista e vendedor começam grátis nos cards acima.</p>
       </div>
 
       <div class="free-grid">
-        <article class="free-card rv">
-          <span class="free-tag">Grátis</span>
-          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.5a3.5 3.5 0 0 1 0 6.4M18.5 14.9c1.7.8 2.5 2.6 2.5 5.1"/></svg></span>
-          <h3>CRM do Vendedor</h3>
-          <p>Para vendedor de consórcio: clientes, ligações e comissões organizados.</p>
-          <a class="btn btn-dark" href="https://crm-vendedor-taconferidopro.vercel.app" target="_blank" rel="noopener" data-umami-event="gratis" data-umami-event-produto="CRM do Vendedor">Acessar grátis</a>
-        </article>
-
-        <article class="free-card rv">
-          <span class="free-tag">Grátis</span>
-          <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/></svg></span>
-          <h3>ImobPro do Corretor</h3>
-          <p>Para corretor autônomo: imóveis, clientes e agenda em um só lugar.</p>
-          <a class="btn btn-dark" href="https://corretorpro-plum.vercel.app" target="_blank" rel="noopener" data-umami-event="gratis" data-umami-event-produto="ImobPro do Corretor">Acessar grátis</a>
-        </article>
-
         <article class="free-card rv">
           <span class="free-tag">Grátis</span>
           <span class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg></span>
@@ -937,7 +926,7 @@ footer{padding:44px 0 96px;color:var(--muted)}
 
       <p class="free-warn rv" role="note">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L2.5 20h19L12 3z"/><path d="M12 10v4.5M12 17.5h.01"/></svg>
-        <span>Grátis, sem cadastro. Seus dados ficam só neste aparelho — antes de trocar de celular ou computador, faça o backup dentro da ferramenta. Guarde seu código de recuperação de senha.</span>
+        <span>Grátis, sem cadastro. Seus dados ficam só neste aparelho — antes de trocar de celular ou computador, faça o backup dentro da ferramenta. Faça a exportação dentro da ferramenta quando ela oferecer.</span>
       </p>
     </div>
   </section>
